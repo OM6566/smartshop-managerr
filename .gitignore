@@ -1,0 +1,18 @@
+﻿# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.class
+
+# IDE / Editor
+.idea/
+.vscode/
+
+# OS / Logs
+.DS_Store
+Thumbs.db
+*.log
